@@ -3,23 +3,31 @@
     "id": "979882494510",
     "restype": "watchface",
     "name": "米环管理Pro",
-    "description": "米环管理Pro，一款Lua表盘，提供应用管理、清理缓存、恢复数据等实用功能，\n基于原作者@xinghengCH的米环管理而制作，目前本表盘仅适配小米手环10Pro（非国际版）\nv4.103.053、v4.103.060固件使用，其余固件请勿安装使用！！！\n表盘UI来自：UI①：@无源流沙 UI②：@迟雪；并且提供用户可切换UI能力；\n进入米环管理主菜单方法：点击主表盘三次（默认设置，可更改）即可进入。\n目前为首个版本，如有问题bug和意见请反馈至评论区！\n\n仅限v4.103.053、v4.103.060固件使用！！！",
+    "description": "米环管理Pro，一款Lua表盘，提供应用管理、清理缓存、恢复数据等实用功能，\n基于原作者@xinghengCH的米环管理而制作，目前本表盘仅适配小米手环10Pro（非国际版）\nv4.103.053、v4.103.060固件使用，其余固件请勿安装使用！！！\n表盘UI来自：UI①：@无源流沙 UI②：@迟雪，经作者同意后使用；并且提供用户可切换UI能力；\n进入米环管理主菜单方法：点击主表盘三次（默认设置，可更改）即可进入。\n目前为首个版本，如有问题bug和意见请反馈至评论区！\n\n仅限v4.103.053、v4.103.060固件使用！！！",
     "preview": [
       "media/device-1798353209717.png",
-      "media/device-1798364934304.png",
-      "media/device-1798364948489.png",
-      "media/device-1798364943641.png",
-      "media/device-1798364940174.png",
+      "media/device-1798353602597.gif",
+      "media/device-1798353223308.png",
+      "media/device-1798353220776.png",
+      "media/device-1798353231219.png",
+      "media/device-1798353242062.png",
+      "media/device-1798353245741.png",
+      "media/device-1798363945938.png",
       "media/device-1798363983748.png",
-      "media/device-1798364936798.png",
-      "media/device-1798364987186.png"
+      "media/device-1798364987186.png",
+      "media/device-1798364948489.png",
+      "media/device-1798364943641.png"
     ],
     "icon": "media/icon2_resized.webp",
-    "cover": "media/1.webp",
+    "cover": "media/11.webp",
     "author": [
       {
         "name": "bandbbs_4503788",
         "bindABAccount": true
+      },
+      {
+        "name": "bandbbs_2052034",
+        "bindABAccount": false
       }
     ]
   },
